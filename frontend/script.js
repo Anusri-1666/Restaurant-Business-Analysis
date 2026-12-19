@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:5000";
+const API_URL = "";
 
 // Convert special characters to safe HTML
 function escapeHTML(value) {
@@ -18,6 +18,9 @@ function escapeHTML(value) {
 async function loadSummary() {
     try {
         const response = await fetch(`${API_URL}/api/summary`);
+
+        if (!response.ok) throw new Error("Summary API failed");
+
         const data = await response.json();
 
         document.getElementById("totalRestaurants").textContent =
@@ -38,6 +41,9 @@ async function loadSummary() {
 async function loadSentiment() {
     try {
         const response = await fetch(`${API_URL}/api/sentiment`);
+
+        if (!response.ok) throw new Error("Sentiment API failed");
+
         const data = await response.json();
 
         const container = document.getElementById("sentimentData");
@@ -61,6 +67,8 @@ async function loadRestaurants(search = "") {
         const response = await fetch(
             `${API_URL}/api/restaurants?search=${encodeURIComponent(search)}`
         );
+
+        if (!response.ok) throw new Error("Restaurant API failed");
 
         const data = await response.json();
         const table = document.getElementById("restaurantTable");
@@ -98,7 +106,7 @@ function searchRestaurants() {
     loadRestaurants(searchValue);
 }
 
-// Load all dashboard information when the page opens
+// Load dashboard information
 window.onload = function () {
     loadSummary();
     loadSentiment();
