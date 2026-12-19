@@ -1,0 +1,245 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6fb;
+    color: #252b40;
+}
+
+/* Navigation */
+.header {
+    background: #202b46;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #8daaff;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(120deg, #344d80, #697fd0);
+    color: white;
+    padding: 65px 35px;
+    margin: 30px 0;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Section headings */
+section {
+    margin-bottom: 45px;
+}
+
+section h2 {
+    font-size: 25px;
+    margin-bottom: 22px;
+    color: #202b46;
+}
+
+/* Summary cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #536fbd;
+}
+
+.summary-card h3 {
+    color: #68738a;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.summary-card p {
+    font-size: 27px;
+    font-weight: bold;
+    color: #344d80;
+}
+
+/* Charts */
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.chart-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.chart-card h3 {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.chart-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Search */
+#searchInput {
+    width: 75%;
+    padding: 12px;
+    border: 1px solid #cbd1df;
+    border-radius: 7px;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+button {
+    padding: 12px 22px;
+    background: #536fbd;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #344d80;
+}
+
+/* Restaurant table */
+.table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e8ef;
+    font-size: 14px;
+}
+
+th {
+    background: #202b46;
+    color: white;
+}
+
+tr:hover {
+    background: #f1f4fc;
+}
+
+/* Insights */
+.insight-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.insight-card p {
+    padding: 12px;
+    border-bottom: 1px solid #e5e8ef;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background: #202b46;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* Responsive design */
+@media (max-width: 750px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .summary-cards,
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+
+    button {
+        margin-bottom: 15px;
+    }
+}

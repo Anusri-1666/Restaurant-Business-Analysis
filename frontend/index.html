@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Business Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Restaurant Analytics</div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#analysis">Analysis</a>
+            <a href="#restaurants">Restaurants</a>
+            <a href="#insights">Insights</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero" id="dashboard">
+            <h1>Restaurant Business Analysis</h1>
+            <p>Explore restaurant ratings, pricing, cuisines and customer reviews in Bangalore.</p>
+        </section>
+
+        <section class="summary-section">
+            <h2>Project Overview</h2>
+
+            <div class="summary-cards">
+                <div class="summary-card">
+                    <h3>Total Restaurants</h3>
+                    <p id="totalRestaurants">Loading...</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Average Rating</h3>
+                    <p id="averageRating">Loading...</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Average Cost for Two</h3>
+                    <p id="averageCost">Loading...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="analysis">
+            <h2>Data Visualizations</h2>
+
+            <div class="chart-grid">
+                <div class="chart-card">
+                    <h3>Restaurant Rating Distribution</h3>
+                    <img src="/visualizations/rating_distribution.png" alt="Rating distribution">
+                </div>
+
+                <div class="chart-card">
+                    <h3>Top 10 Popular Cuisines</h3>
+                    <img src="/visualizations/top_10_cuisines.png" alt="Popular cuisines">
+                </div>
+
+                <div class="chart-card">
+                    <h3>Average Cost by Cuisine</h3>
+                    <img src="/visualizations/average_cost_by_cuisine.png" alt="Average cost by cuisine">
+                </div>
+
+                <div class="chart-card">
+                    <h3>Restaurant Rating vs Cost</h3>
+                    <img src="/visualizations/rating_vs_cost.png" alt="Rating versus cost">
+                </div>
+
+                <div class="chart-card">
+                    <h3>Online Ordering vs Rating</h3>
+                    <img src="/visualizations/online_order_vs_rating.png" alt="Online ordering versus rating">
+                </div>
+
+                <div class="chart-card">
+                    <h3>Customer Sentiment Distribution</h3>
+                    <img src="/visualizations/customer_sentiment.png" alt="Customer sentiment">
+                </div>
+            </div>
+        </section>
+
+        <section class="sentiment-section">
+            <h2>Customer Sentiment Analysis</h2>
+            <div id="sentimentData" class="summary-cards">
+                Loading sentiment data...
+            </div>
+        </section>
+
+        <section id="restaurants">
+            <h2>Explore Restaurants</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search restaurant by name..."
+            >
+
+            <button onclick="searchRestaurants()">Search</button>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Location</th>
+                            <th>Cuisines</th>
+                            <th>Rating</th>
+                            <th>Votes</th>
+                            <th>Cost for Two</th>
+                            <th>Online Order</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="restaurantTable">
+                        <tr>
+                            <td colspan="7">Loading restaurants...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="insights">
+            <h2>Key Project Insights</h2>
+
+            <div class="insight-card">
+                <p>Most restaurants have ratings between 3.5 and 4.2.</p>
+                <p>North Indian cuisine has the highest number of restaurant listings.</p>
+                <p>Restaurant cost does not show a strong relationship with ratings.</p>
+                <p>Approximately 58.9% of restaurants support online ordering.</p>
+                <p>Approximately 63.16% of customer reviews are positive based on review ratings.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Restaurant Business Analysis | Foundations of Data Engineering Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
